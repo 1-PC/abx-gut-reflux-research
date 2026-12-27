@@ -7,3 +7,4 @@ M.Tech research project evaluating whether recent antibiotic exposure improves n
 conda create -n gut_research python=3.11 -y
 conda activate gut_research
 pip install -r requirements.txt
+https://osf.io/w6r7c/overview
