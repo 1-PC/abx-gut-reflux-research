@@ -1,0 +1,3 @@
+sensitivity_check,n_test,auc_round_a,auc_round_b,delta_auc,delong_p
+Medically-diagnosed acid reflux only (LightGBM),4198,0.6568,0.664,0.0073,0.0729056326391142
+"SMOTE oversampling in train folds (LightGBM, Round B)",4436,0.642,0.648,0.006,0.1650755646288018

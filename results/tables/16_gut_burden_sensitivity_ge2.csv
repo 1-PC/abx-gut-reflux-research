@@ -1,0 +1,4 @@
+sensitivity_check,n_test,pos_rate_pct,auc_round_a,auc_round_b,delta_auc,delong_p
+Severe gut burden >=2 (Logistic Regression),4115,12.1,0.6645,0.6735,0.009,0.026893928412601742
+Severe gut burden >=2 (LightGBM),4115,12.1,0.6862,0.6933,0.0071,0.15790306917347974
+"SMOTE oversampling in train fold (LightGBM, Burden >=1)",4115,38.44,0.6834,0.6831,-0.0003,0.9202625342632671
