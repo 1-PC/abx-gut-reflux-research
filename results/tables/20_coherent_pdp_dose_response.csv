@@ -1,0 +1,21 @@
+outcome,abx_recency_score,abx_label,mean_pred_prob,ci95_low,ci95_high,pct_risk,abs_diff_vs_none_pct,rel_ratio_vs_none
+Acid Reflux (Any),0,None (>1 yr),0.20965,0.2071,0.21221,20.97,0.0,1.0
+Acid Reflux (Any),1,Past Year,0.23865,0.2358,0.24151,23.87,2.9,1.138
+Acid Reflux (Any),2,Past 6 Mo,0.25137,0.24834,0.25441,25.14,4.17,1.199
+Acid Reflux (Any),3,Past Month,0.28374,0.28039,0.2871,28.37,7.4,1.353
+Acid Reflux (Any),4,Past Week,0.3182,0.31453,0.32187,31.82,10.85,1.518
+Acid Reflux (Med. Diagnosed),0,None (>1 yr),0.16465,0.16225,0.16705,16.46,0.0,1.0
+Acid Reflux (Med. Diagnosed),1,Past Year,0.19186,0.18911,0.19462,19.19,2.73,1.165
+Acid Reflux (Med. Diagnosed),2,Past 6 Mo,0.21325,0.21018,0.21631,21.32,4.86,1.295
+Acid Reflux (Med. Diagnosed),3,Past Month,0.24562,0.24216,0.24908,24.56,8.1,1.492
+Acid Reflux (Med. Diagnosed),4,Past Week,0.28068,0.27681,0.28454,28.07,11.61,1.705
+Gut Burden (>=1 Indicator),0,None (>1 yr),0.36939,0.36532,0.37346,36.94,0.0,1.0
+Gut Burden (>=1 Indicator),1,Past Year,0.40054,0.3964,0.40468,40.05,3.11,1.084
+Gut Burden (>=1 Indicator),2,Past 6 Mo,0.41376,0.40967,0.41785,41.38,4.44,1.12
+Gut Burden (>=1 Indicator),3,Past Month,0.43666,0.43259,0.44073,43.67,6.73,1.182
+Gut Burden (>=1 Indicator),4,Past Week,0.47206,0.46796,0.47616,47.21,10.27,1.278
+Severe Gut Burden (>=2),0,None (>1 yr),0.11001,0.10806,0.11196,11.0,0.0,1.0
+Severe Gut Burden (>=2),1,Past Year,0.13326,0.13102,0.13549,13.33,2.33,1.211
+Severe Gut Burden (>=2),2,Past 6 Mo,0.13536,0.13311,0.13761,13.54,2.54,1.23
+Severe Gut Burden (>=2),3,Past Month,0.16308,0.16054,0.16563,16.31,5.31,1.482
+Severe Gut Burden (>=2),4,Past Week,0.19523,0.19238,0.19807,19.52,8.52,1.775
