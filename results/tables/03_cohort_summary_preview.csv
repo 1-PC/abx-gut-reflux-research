@@ -1,0 +1,43 @@
+variable,category,count,pct_of_cohort
+antibiotic_history,I have not taken antibiotics in the past year.,9641,65.21
+antibiotic_history,Year,2229,15.08
+antibiotic_history,6 months,1999,13.52
+antibiotic_history,Month,561,3.79
+antibiotic_history,Week,354,2.39
+acid_reflux,I do not have this condition,11435,77.35
+acid_reflux,"Diagnosed by a medical professional (doctor, physician assistant)",2556,17.29
+acid_reflux,Self-diagnosed,745,5.04
+acid_reflux,Diagnosed by an alternative medicine practitioner,48,0.32
+ibs,I do not have this condition,11349,76.77
+ibs,"Diagnosed by a medical professional (doctor, physician assistant)",2097,14.18
+ibs,Self-diagnosed,935,6.32
+ibs,Missing,282,1.91
+ibs,Diagnosed by an alternative medicine practitioner,121,0.82
+ibd,I do not have this condition,13780,93.21
+ibd,"Diagnosed by a medical professional (doctor, physician assistant)",535,3.62
+ibd,Missing,330,2.23
+ibd,Self-diagnosed,115,0.78
+ibd,Diagnosed by an alternative medicine practitioner,24,0.16
+cdiff,I do not have this condition,14218,96.17
+cdiff,Missing,298,2.02
+cdiff,"Diagnosed by a medical professional (doctor, physician assistant)",215,1.45
+cdiff,Diagnosed by an alternative medicine practitioner,27,0.18
+cdiff,Self-diagnosed,26,0.18
+sibo,I do not have this condition,13600,91.99
+sibo,Missing,381,2.58
+sibo,"Diagnosed by a medical professional (doctor, physician assistant)",341,2.31
+sibo,Self-diagnosed,305,2.06
+sibo,Diagnosed by an alternative medicine practitioner,157,1.06
+bowel_movement_quality,I tend to have normal formed stool - Type 3 and 4,10579,71.56
+bowel_movement_quality,"I tend to have diarrhea (watery stool) - Type 5, 6 and 7",2164,14.64
+bowel_movement_quality,I tend to be constipated (have difficulty passing stool) - Type 1 and 2,1587,10.73
+bowel_movement_quality,Missing,454,3.07
+sex,female,8824,59.69
+sex,male,5886,39.81
+sex,Missing,59,0.4
+sex,other,15,0.1
+bmi_cat,Normal,7993,54.07
+bmi_cat,Overweight,3859,26.1
+bmi_cat,Obese,2070,14.0
+bmi_cat,Underweight,487,3.29
+bmi_cat,Missing,375,2.54

@@ -1,0 +1,9 @@
+step,remaining_n,removed_n,note
+0. Raw AGP Study 10317 records,42482,0,All rows in Qiita sample information table
+1. Human host records only,37159,5323,"Excluded non-human, blanks, and lab controls"
+2. Human fecal (gut) records,30622,6537,"Excluded oral, skin, blood, and vaginal body sites"
+3. Adults aged 18-80 years,26751,3871,"Excluded missing age, <18, >80, and implausible ages"
+4. Valid antibiotic_history,26323,428,Excluded missing or unmapped antibiotic responses
+5. Valid acid_reflux,17441,8882,Excluded missing or unmapped acid reflux responses
+6a. Non-missing host_subject_id,17441,0,Required for subject-level deduplication
+6b. Unique adult participants (deduplicated),14784,2657,"Retained 1 record per unique host_subject_id (most complete, earliest timestamp)"

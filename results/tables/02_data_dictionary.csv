@@ -1,0 +1,36 @@
+variable,role,data_type,non_missing_n,missing_n,missing_pct,n_unique,status,values_or_distribution
+sample_name,Identifier,Categorical / Ordinal,14784,0,0.0,14784,Retained,10317.000097358 | 10317.000047655 | 10317.X00180266 | 10317.000046285 | 10317.000109053
+acid_reflux,Primary Outcome,Categorical / Ordinal,14784,0,0.0,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+age_cat,Demographic Covariate,Categorical / Ordinal,14784,0,0.0,7,Retained,40s | 50s | 30s | 60s | 20s
+alcohol_consumption,Lifestyle Covariate,Categorical / Ordinal,14703,81,0.55,2,Retained,Yes | No
+alcohol_frequency,Lifestyle Covariate,Categorical / Ordinal,14703,81,0.55,5,Retained,Rarely (a few times/month) | Occasionally (1-2 times/week) | Never | Regularly (3-5 times/week) | Daily
+antibiotic_history,Primary Exposure,Categorical / Ordinal,14784,0,0.0,5,Retained,I have not taken antibiotics in the past year. | Year | 6 months | Month | Week
+autoimmune,Comorbidity Covariate,Categorical / Ordinal,14603,181,1.22,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+bmi_cat,Anthropometric Covariate,Categorical / Ordinal,14409,375,2.54,4,Retained,Normal | Overweight | Obese | Underweight
+bowel_movement_frequency,GI Symptom Covariate,Categorical / Ordinal,13386,1398,9.46,6,Retained,One | Two | Less than one | Three | Four
+bowel_movement_quality,Secondary Outcome Component / Symptom,Categorical / Ordinal,14330,454,3.07,3,Retained,"I tend to have normal formed stool - Type 3 and 4 | I tend to have diarrhea (watery stool) - Type 5, 6 and 7 | I tend to be constipated (have difficulty passing stool) - Type 1 and 2"
+cdiff,Secondary Outcome Component,Categorical / Ordinal,14486,298,2.02,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Diagnosed by an alternative medicine practitioner | Self-diagnosed"
+collection_timestamp,Metadata,Categorical / Ordinal,14784,0,0.0,13439,Retained,2022-10-13T08:00:00 | 2022-10-13T11:30:00 | 2023-04-17T08:00:00 | 2023-04-14T08:30:00 | 2023-04-14T08:00:00
+country_residence,Demographic,Categorical / Ordinal,14681,103,0.7,78,Retained,United States | United Kingdom | Mexico | Spain | Japan
+diabetes,Comorbidity Covariate,Categorical / Ordinal,14690,94,0.64,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+diet_type,Diet Covariate,Categorical / Ordinal,14566,218,1.47,5,Retained,Omnivore | Omnivore but do not eat red meat | Vegetarian but eat seafood | Vegetarian | Vegan
+exercise_frequency,Lifestyle Covariate,Categorical / Ordinal,14721,63,0.43,5,Retained,Regularly (3-5 times/week) | Occasionally (1-2 times/week) | Daily | Rarely (a few times/month) | Never
+fruit_frequency,Diet Covariate,Categorical / Ordinal,14679,105,0.71,5,Retained,Daily | Regularly (3-5 times/week) | Occasionally (1-2 times/week) | Rarely (less than once/week) | Never
+host_subject_id,Identifier,Categorical / Ordinal,14784,0,0.0,14784,Retained,3ae8682d6ea19de09a465198fd582eea5795a211dfe6ff0308e99d7ff22cd7d90b8588c515f211de60c414b6fa717bc37fdae75999b11916f9527c0c33890132 | 764706fb4b90ec9d1bdb9db511cec30851078e97c8e63dba107379b999fc1faf4e75aa1d3b9c8b05fd8c667a3cbfc91e7ef2a09f94b1a503be423034b0f42a39 | ['0000a9f40257c3865974f0bb667e12afd3b6ce9463cffe1496fda102b781bdd9f0ef2ce113a635fea321ab22429b3a2186aab36e95f5fb021606ea48b6ed77eb'] | ['0003b5402f84a4deeb7b2fb851d1b145807b5ac93efd9f09830d69f0bc29cf99d21de51699d032f5fe2d56404967b001d5294efa11740d90e95c1ed3acb37cbf'] | ['000624c63e3cca9eb231747862a4dcd70170658cee4d376aea8052a09b08dbf8e015e9760f8ca5d7f49a2ad7d5d92cd054cd554b6e305f53ae04d97ee940cb38']
+ibd,Secondary Outcome Component,Categorical / Ordinal,14454,330,2.23,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+ibs,Secondary Outcome Component,Categorical / Ordinal,14502,282,1.91,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+mental_illness,Comorbidity / Psychosocial Covariate,Categorical / Ordinal,14615,169,1.14,2,Retained,No | Yes
+milk_cheese_frequency,Diet Covariate,Categorical / Ordinal,14683,101,0.68,5,Retained,Regularly (3-5 times/week) | Daily | Occasionally (1-2 times/week) | Rarely (less than once/week) | Never
+probiotic_frequency,Diet / Microbiome Covariate,Categorical / Ordinal,14630,154,1.04,5,Retained,Never | Rarely (a few times/month) | Daily | Occasionally (1-2 times/week) | Regularly (3-5 times/week)
+red_meat_frequency,Diet Covariate,Categorical / Ordinal,14664,120,0.81,5,Retained,Occasionally (1-2 times/week) | Rarely (less than once/week) | Regularly (3-5 times/week) | Never | Daily
+seasonal_allergies,Comorbidity Covariate,Categorical / Ordinal,14546,238,1.61,2,Retained,No | Yes
+sex,Demographic Covariate,Categorical / Ordinal,14725,59,0.4,3,Retained,female | male | other
+sibo,Auxiliary GI Marker (Sensitivity Only),Categorical / Ordinal,14403,381,2.58,4,Retained,"I do not have this condition | Diagnosed by a medical professional (doctor, physician assistant) | Self-diagnosed | Diagnosed by an alternative medicine practitioner"
+sleep_duration,Lifestyle Covariate,Categorical / Ordinal,14715,69,0.47,5,Retained,7-8 hours | 6-7 hours | 5-6 hours | 8 or more hours | Less than 5 hours
+smoking_frequency,Lifestyle Covariate,Categorical / Ordinal,14719,65,0.44,5,Retained,Never | Rarely (a few times/month) | Daily | Occasionally (1-2 times/week) | Regularly (3-5 times/week)
+sugary_sweets_frequency,Diet Covariate,Categorical / Ordinal,14672,112,0.76,5,Retained,Rarely (less than once/week) | Occasionally (1-2 times/week) | Regularly (3-5 times/week) | Never | Daily
+types_of_plants,Diet Covariate,Categorical / Ordinal,14562,222,1.5,5,Retained,11 to 20 | 6 to 10 | 21 to 30 | More than 30 | Less than 5
+vegetable_frequency,Diet Covariate,Categorical / Ordinal,14660,124,0.84,5,Retained,Daily | Regularly (3-5 times/week) | Occasionally (1-2 times/week) | Rarely (less than once/week) | Never
+whole_grain_frequency,Diet Covariate,Categorical / Ordinal,14597,187,1.26,5,Retained,Regularly (3-5 times/week) | Occasionally (1-2 times/week) | Rarely (less than once/week) | Daily | Never
+age_years_clean,Demographic Covariate,Continuous (float),14784,0,0.0,620,Retained,"Median=48.4, IQR=[36.8, 60.1]"
+bmi_computed,Anthropometric Covariate,Continuous (float),14391,393,2.66,2065,Retained,"Median=23.9, IQR=[21.5, 27.3]"
