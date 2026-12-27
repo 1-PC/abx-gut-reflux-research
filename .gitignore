@@ -1,0 +1,17 @@
+# Ignore raw and large processed datasets (never upload large TSVs to GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
